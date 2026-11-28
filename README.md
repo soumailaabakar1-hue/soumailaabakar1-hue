@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi there! I’m Soumaila
 
-<!--
-**soumailaabakar1-hue/soumailaabakar1-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
 
-Here are some ideas to get you started:
+* BSc Data Science Student
+* Interested in Artificial Intelligence and Machine Learning
+* Learning Python and Data Analysis
+* Passionate about technology and problem-solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Skills & Technologies
+
+* Python
+* Pandas
+* Matplotlib
+* Data Analysis
+* Statistics
+
+My Projects
+
+* Student Performance Analysis: Analyzed academic performance using Python, Pandas and Matplotlib.
+* Bank Management System: Developing a banking application using Python and Object-Oriented Programming.
+
+Current Goals
+
+* Improve my Python programming skills
+* Develop my Data Science knowledge
+* Learn Artificial Intelligence and Machine Learning
+
+Connect With Me
+
+* LinkedIn: linkedin.com/in/soumaila-abakar-1401aa422
