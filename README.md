@@ -19,6 +19,7 @@ My Projects
 
 * Student Performance Analysis: Analyzed academic performance using Python, Pandas and Matplotlib.
 * Bank Management System: Developing a banking application using Python and Object-Oriented Programming.
+* Sales data analysis using Python, Pandas and Matplotlib 
 
 Current Goals
 
